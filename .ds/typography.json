@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "$comment": "학생 승인 글자 계획의 선택. 원시값은 Figma 원본에서 재검증함. AI 직접 수정 금지.",
+  "typography_hash": "36de5e8f95c76e7fe05496f8faf302d0e1ef83182be9287065f8053e03e0386d",
+  "base_hash": "0bbe81e2de29142dbda4ea833da4fd3e452fc54203abd0f1c05b2b1e36273fac",
+  "plan_hash": "8131ef0d7f0d12fdbb6275cc6583957c025fc82afc3b9b637d9d125ed6b75677",
+  "revision": 1,
+  "source_url": "https://www.figma.com/design/OaFZuuz4HHcueQZcWa4va7/Airbnb-UI-Kit--Community-?node-id=245-3518&m=dev",
+  "selections": [
+    {
+      "token": "--font-sans",
+      "style": "Body Copy/12pt Regular",
+      "field": "family",
+      "raw": "SF Pro",
+      "confirmation": "-",
+      "reason": "Primary Airbnb typeface confirmed Loaded in Storybook from my-assets/typo/"
+    },
+    {
+      "token": "--text-body-2",
+      "style": "Body Copy/12pt Regular",
+      "field": "size",
+      "raw": "12",
+      "confirmation": "-",
+      "reason": "Matches Figma Body Copy/12pt Regular (12px) for captions, metadata and small links"
+    },
+    {
+      "token": "--text-title",
+      "style": "Body Copy/18pt Semibold",
+      "field": "size",
+      "raw": "18",
+      "confirmation": "-",
+      "reason": "Matches Figma Body Copy/18pt Semibold (18px) for section and card titles"
+    },
+    {
+      "token": "--font-weight-medium",
+      "style": "Body Copy/18pt Semibold",
+      "field": "weight",
+      "raw": "590",
+      "confirmation": "-",
+      "reason": "Matches Figma SF Pro Semibold weight (590) for titles and emphasis"
+    }
+  ]
+}

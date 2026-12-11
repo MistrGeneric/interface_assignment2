@@ -1,0 +1,54 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--color-surface);
+}
+
+.app-shell {
+  position: relative;
+  min-height: 100vh;
+  width: 100%;
+  overflow-x: clip;
+}
+
+.app-shell__backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.app-shell__backdrop-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(1.04);
+  filter: blur(10px);
+}
+
+.app-shell__backdrop-scrim {
+  position: absolute;
+  inset: 0;
+  background: var(--color-overlay);
+  opacity: 0.45;
+}
+
+.app-shell__backdrop-tint {
+  position: absolute;
+  inset: 0;
+  background: var(--color-primary);
+  opacity: 0.03;
+}
+
+.app-canvas {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: calc(var(--spacing) * 360);
+  min-height: 100vh;
+  margin-inline: auto;
+  background: var(--color-bg);
+  box-shadow: var(--shadow-lg);
+}

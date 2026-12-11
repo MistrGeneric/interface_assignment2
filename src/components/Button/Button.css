@@ -1,0 +1,189 @@
+/* Button — Airbnb UI Kit design */
+/* Semantic tokens only */
+
+.ds-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: calc(var(--spacing) * 2);
+  padding: calc(var(--spacing) * 3) calc(var(--spacing) * 4);
+  border: var(--border-width-thin) solid transparent;
+  border-radius: var(--radius-md);
+  font-family: var(--font-sans);
+  font-size: var(--text-body-1);
+  font-weight: var(--font-weight-type-body-copy-18pt-semibold);
+  line-height: var(--leading-normal);
+  cursor: pointer;
+  transition: background var(--duration-fast) var(--ease-standard),
+              border-color var(--duration-fast) var(--ease-standard);
+  white-space: nowrap;
+}
+
+/* ── Primary: gradient background using primitive tokens ── */
+.ds-button--primary {
+  background: linear-gradient(135deg, var(--color-accent-02) 0%, var(--color-primary-01) 100%);
+  color: var(--color-on-primary);
+  border-color: transparent;
+}
+
+.ds-button--primary:hover:not(:disabled):not([aria-disabled="true"]) {
+  background: linear-gradient(135deg, var(--color-primary-01) 0%, var(--color-accent-02) 100%);
+}
+
+.ds-button--primary:active:not(:disabled):not([aria-disabled="true"]) {
+  background: linear-gradient(135deg, var(--color-primary-01) 0%, var(--color-primary-01) 100%);
+}
+
+/* ── Secondary: dark background ── */
+.ds-button--secondary {
+  background: var(--color-shade-02);
+  color: var(--color-on-primary);
+  border-color: transparent;
+}
+
+.ds-button--secondary:hover:not(:disabled):not([aria-disabled="true"]) {
+  background: var(--color-neutral-08);
+}
+
+.ds-button--secondary:active:not(:disabled):not([aria-disabled="true"]) {
+  background: var(--color-shade-02);
+  filter: brightness(0.8);
+}
+
+/* ── Tertiary: outlined ── */
+.ds-button--tertiary {
+  background: transparent;
+  border-color: var(--color-shade-02);
+  color: var(--color-shade-02);
+}
+
+.ds-button--tertiary:hover:not(:disabled):not([aria-disabled="true"]) {
+  background: var(--color-neutral-01);
+}
+
+.ds-button--tertiary:active:not(:disabled):not([aria-disabled="true"]) {
+  background: var(--color-neutral-01);
+  transform: scale(0.98);
+}
+
+/* ── Text: borderless clickable neutral text (footer / inline actions) ── */
+.ds-button--text {
+  background: transparent;
+  border: 0;
+  border-radius: var(--radius-sm);
+  color: var(--color-text-secondary);
+  font-size: var(--text-body-2);
+  font-weight: var(--font-weight-regular);
+  justify-content: flex-start;
+  text-align: left;
+  padding: 0;
+  min-height: 0;
+  min-width: 0;
+  width: auto;
+}
+
+.ds-button--text.ds-button--s,
+.ds-button--text.ds-button--l {
+  min-height: 0;
+  min-width: 0;
+  padding: 0;
+  width: auto;
+}
+
+.ds-button--text:hover:not(:disabled):not([aria-disabled="true"]) {
+  color: var(--color-text);
+  text-decoration: underline;
+}
+
+.ds-button--text:active:not(:disabled):not([aria-disabled="true"]) {
+  color: var(--color-text);
+}
+
+/* ── Sizes ── */
+.ds-button--l {
+  min-height: calc(var(--spacing) * 12);
+  padding: calc(var(--spacing) * 3) calc(var(--spacing) * 6);
+  width: 100%;
+  max-width: calc(var(--spacing) * 130);
+}
+
+.ds-button--s {
+  min-height: calc(var(--spacing) * 12);
+  padding: calc(var(--spacing) * 3) calc(var(--spacing) * 4);
+  min-width: calc(var(--spacing) * 23);
+}
+
+/* ── Focus ring ── */
+.ds-button:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+/* ── Disabled ── */
+.ds-button:disabled,
+.ds-button[aria-disabled="true"] {
+  background: var(--color-surface);
+  color: var(--color-text-disabled);
+  border-color: var(--color-border);
+  cursor: not-allowed;
+}
+
+.ds-button--primary:disabled,
+.ds-button--primary[aria-disabled="true"] {
+  background: var(--color-neutral-02);
+}
+
+.ds-button--secondary:disabled,
+.ds-button--secondary[aria-disabled="true"] {
+  background: var(--color-neutral-02);
+}
+
+.ds-button--tertiary:disabled,
+.ds-button--tertiary[aria-disabled="true"] {
+  background: transparent;
+  border-color: var(--color-border);
+}
+
+/* ── Loading state ── */
+.ds-button--loading {
+  position: relative;
+  color: transparent !important;
+  pointer-events: none;
+}
+
+.ds-button--loading .ds-button__label {
+  visibility: hidden;
+}
+
+.ds-button__spinner {
+  position: absolute;
+  width: calc(var(--spacing) * 5);
+  height: calc(var(--spacing) * 5);
+  border: 2px solid transparent;
+  border-top-color: currentColor;
+  border-radius: 50%;
+  animation: ds-button-spin 0.6s linear infinite;
+}
+
+.ds-button--primary .ds-button__spinner,
+.ds-button--secondary .ds-button__spinner {
+  border-top-color: var(--color-on-primary);
+}
+
+.ds-button--tertiary .ds-button__spinner {
+  border-top-color: var(--color-shade-02);
+}
+
+@keyframes ds-button-spin {
+  to { transform: rotate(360deg); }
+}
+
+/* ── Icon wrapper ── */
+.ds-button__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: calc(var(--spacing) * 4);
+  height: calc(var(--spacing) * 4);
+}

@@ -1,0 +1,49 @@
+/* Callout — semantic/layout tokens only. No primitive literals (G1). */
+.ds-callout {
+  display: flex;
+  gap: calc(var(--spacing) * 3);
+  padding: calc(var(--spacing) * 4);
+  background: var(--color-surface-raised);
+  border: var(--border-width-thin) solid var(--color-border);
+  border-radius: var(--radius-md);
+  font-family: var(--font-sans);
+}
+
+.ds-callout--horizontal {
+  flex-direction: row;
+  align-items: flex-start;
+}
+
+.ds-callout--vertical {
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.ds-callout__icon {
+  flex: 0 0 auto;
+}
+
+.ds-callout__body {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--spacing) * 1);
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+.ds-callout__title {
+  margin: 0;
+  font-size: var(--text-type-body-copy-18pt-semibold);
+  font-weight: var(--font-weight-type-body-copy-18pt-semibold);
+  line-height: 1;
+  letter-spacing: var(--tracking-type-body-copy-18pt-semibold);
+  color: var(--color-text);
+}
+
+.ds-callout__text {
+  font-size: var(--text-body-1);
+  font-weight: var(--font-weight-regular);
+  line-height: 1;
+  letter-spacing: 0;
+  color: var(--color-text-secondary);
+}

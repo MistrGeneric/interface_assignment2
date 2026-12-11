@@ -1,0 +1,108 @@
+/* Chips — Airbnb UI Kit design */
+/* Semantic tokens only */
+
+.ds-chips {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: calc(var(--spacing) * 2);
+  border: var(--border-width-thin) solid var(--color-border);
+  border-radius: var(--radius-full);
+  font-family: var(--font-sans);
+  font-size: var(--text-body-2);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--leading-normal);
+  background: var(--color-bg);
+  color: var(--color-text);
+  cursor: pointer;
+  transition: background var(--duration-fast) var(--ease-standard),
+              border-color var(--duration-fast) var(--ease-standard);
+  white-space: nowrap;
+  user-select: none;
+}
+
+/* ── Default variant ── */
+.ds-chips--default {
+  padding: calc(var(--spacing) * 2.5) calc(var(--spacing) * 5);
+  min-height: calc(var(--spacing) * 10);
+}
+
+/* ── Map variant ── */
+.ds-chips--map {
+  padding: calc(var(--spacing) * 1.5) calc(var(--spacing) * 2);
+  min-height: calc(var(--spacing) * 7);
+  border-color: transparent;
+  font-weight: var(--font-weight-type-body-copy-18pt-semibold);
+  box-shadow: var(--shadow-sm);
+}
+
+/* ── Hover state ── */
+.ds-chips--default:hover:not(:disabled):not([aria-disabled="true"]) {
+  border-color: var(--color-text);
+}
+
+.ds-chips--map:hover:not(:disabled):not([aria-disabled="true"]) {
+  box-shadow: var(--shadow-md);
+}
+
+/* ── Pressed/Active state ── */
+.ds-chips--default:active:not(:disabled):not([aria-disabled="true"]) {
+  border-color: var(--color-text);
+  transform: scale(0.95);
+}
+
+.ds-chips--map:active:not(:disabled):not([aria-disabled="true"]) {
+  transform: scale(0.95);
+}
+
+/* ── Selected state ── */
+.ds-chips--selected {
+  background: var(--color-text);
+  border-color: var(--color-text);
+  color: var(--color-bg);
+}
+
+.ds-chips--selected:hover:not(:disabled):not([aria-disabled="true"]) {
+  background: var(--color-neutral-08);
+  border-color: var(--color-neutral-08);
+}
+
+/* ── Focus ring (double border effect) ── */
+.ds-chips:focus-visible {
+  outline: 2px solid var(--color-text);
+  outline-offset: 2px;
+}
+
+/* ── Disabled state ── */
+.ds-chips:disabled,
+.ds-chips[aria-disabled="true"] {
+  background: var(--color-surface);
+  color: var(--color-text-disabled);
+  border-color: var(--color-border);
+  cursor: not-allowed;
+}
+
+.ds-chips--map:disabled,
+.ds-chips--map[aria-disabled="true"] {
+  box-shadow: none;
+}
+
+.ds-chips--selected:disabled,
+.ds-chips--selected[aria-disabled="true"] {
+  background: var(--color-text-disabled);
+  border-color: var(--color-text-disabled);
+}
+
+/* ── Icon wrapper ── */
+.ds-chips__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: calc(var(--spacing) * 4);
+  height: calc(var(--spacing) * 4);
+}
+
+.ds-chips--map .ds-chips__icon {
+  color: var(--color-primary);
+}

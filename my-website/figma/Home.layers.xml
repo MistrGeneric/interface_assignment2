@@ -1,0 +1,477 @@
+<frame id="319:87" name="Airbnb · Browse stays" x="-694" y="-431" width="1440" height="3095.158447265625">
+  <frame id="320:242" name="Main navigation" x="0" y="0" width="1440" height="81">
+    <instance id="320:244" name="Login" x="1111" y="21" width="249" height="38" />
+    <instance id="320:245" name="Logo" x="80" y="21" width="102" height="32" />
+  </frame>
+  <frame id="320:446" name="Find your getaway" x="0" y="145" width="1440" height="440">
+    <frame id="320:447" name="Hero" x="0" y="0" width="1440" height="440" />
+  </frame>
+  <frame id="319:124" name="Listing type navigation" x="0" y="649" width="1440" height="64">
+    <frame id="322:127" name="All · Selected" x="80" y="0" width="88" height="64">
+      <frame id="322:128" name="All icon and label" x="8" y="7.999996185302734" width="72" height="40">
+        <frame id="322:129" name="All icon" x="5" y="4" width="32" height="32" />
+        <instance id="322:133" name="All label" x="49" y="11.5" width="18" height="17" />
+      </frame>
+      <line id="322:137" name="Selected listing type" x="0" y="55.999996185302734" width="88" height="0.000007693204338465875" />
+    </frame>
+    <frame id="322:138" name="Homes" x="363.25" y="0" width="92" height="64">
+      <frame id="322:139" name="Homes icon and label" x="0" y="16" width="92" height="32">
+        <instance id="322:140" name="Homes icon" x="0" y="0" width="32" height="32" />
+        <instance id="322:148" name="Homes label" x="44" y="7.5" width="48" height="17" />
+      </frame>
+    </frame>
+    <frame id="322:152" name="Hotels" x="650.5" y="0" width="88" height="64">
+      <frame id="322:153" name="Hotels icon and label" x="0" y="16" width="88" height="32">
+        <instance id="322:154" name="Hotels icon" x="0" y="0" width="32" height="32" />
+        <instance id="322:169" name="Hotels label" x="44" y="7.5" width="44" height="17" />
+      </frame>
+    </frame>
+    <frame id="322:173" name="Experiences" x="933.75" y="0" width="128" height="64">
+      <frame id="322:174" name="Experiences icon and label" x="0" y="16" width="128" height="32">
+        <instance id="322:175" name="Experiences icon" x="0" y="0" width="32" height="32" />
+        <instance id="322:181" name="Experiences label" x="44" y="7.5" width="84" height="17" />
+      </frame>
+    </frame>
+    <frame id="322:185" name="Services" x="1257" y="0" width="103" height="64">
+      <frame id="322:186" name="Services icon and label" x="0" y="16" width="103" height="32">
+        <instance id="322:187" name="Services icon" x="0" y="0" width="32" height="32" />
+        <instance id="322:192" name="Services label" x="44" y="7.5" width="59" height="17" />
+      </frame>
+    </frame>
+  </frame>
+  <frame id="319:125" name="Listing gallery" x="0" y="777" width="1440" height="1258.158447265625">
+    <frame id="319:282" name="Gallery heading" x="80" y="0" width="1280" height="28">
+      <text id="319:283" name="Homes for your next getaway" x="0" y="0" width="313" height="28" />
+      <text id="319:284" name="Prices shown per night, before taxes" x="1038" y="5" width="242" height="18" />
+    </frame>
+    <frame id="319:285" name="Featured stays" x="80" y="52" width="1280" height="386.05279541015625">
+      <frame id="320:279" name="Sunlit desert retreat" x="0" y="0" width="302" height="386.05279541015625">
+        <rounded-rectangle id="320:280" name="image" x="0" y="0" width="302" height="286.05279541015625" />
+        <frame id="320:281" name="heart" x="262" y="16" width="24" height="24" />
+        <frame id="320:283" name="Location / Dates" x="0" y="302.05279541015625" width="156" height="84">
+          <frame id="320:284" name="Info" x="0" y="0" width="156" height="59">
+            <text id="320:285" name="line 1" x="0" y="0" width="156" height="17" />
+            <text id="320:286" name="line 3" x="0" y="21" width="101" height="17" />
+            <text id="320:287" name="dates" x="0" y="42" width="76" height="17" />
+          </frame>
+          <frame id="320:288" name="price" x="0" y="67" width="73" height="17">
+            <text id="320:289" name="$289 night" x="0" y="0" width="73" height="17" />
+          </frame>
+        </frame>
+        <frame id="320:290" name="star / price" x="252" y="302.05279541015625" width="50" height="17">
+          <star id="320:291" name="Star 1" x="0" y="0.5" width="16" height="16" />
+          <text id="320:292" name="4.91" x="20" y="0" width="30" height="17" />
+        </frame>
+        <frame id="320:293" name="ellipses" x="126.5" y="272.05279541015625" width="49" height="6" />
+        <frame id="320:300" name="superhost / badge" x="16" y="16" width="88" height="25" hidden="true">
+          <text id="320:301" name="Superhost" x="8" y="4" width="72" height="17" />
+        </frame>
+      </frame>
+      <frame id="319:469" name="Coastal oceanfront home" x="326" y="0" width="302" height="386.05279541015625">
+        <rounded-rectangle id="319:492" name="Malibu stay photo" x="0" y="0" width="302" height="286.05279541015625" />
+        <frame id="319:471" name="heart" x="262" y="16" width="24" height="24" />
+        <frame id="319:473" name="Location / Dates" x="0" y="302.05279541015625" width="118" height="84">
+          <frame id="319:474" name="Info" x="0" y="0" width="118" height="59">
+            <text id="319:475" name="line 1" x="0" y="0" width="118" height="17" />
+            <text id="319:476" name="line 3" x="0" y="21" width="90" height="17" />
+            <text id="319:477" name="dates" x="0" y="42" width="63" height="17" />
+          </frame>
+          <frame id="319:478" name="price" x="0" y="67" width="73" height="17">
+            <text id="319:479" name="$425 night" x="0" y="0" width="73" height="17" />
+          </frame>
+        </frame>
+        <frame id="319:480" name="star / price" x="252" y="302.05279541015625" width="50" height="17">
+          <star id="319:481" name="Star 1" x="0" y="0.5" width="16" height="16" />
+          <text id="319:482" name="4.96" x="20" y="0" width="30" height="17" />
+        </frame>
+        <frame id="319:483" name="ellipses" x="126.5" y="272.05279541015625" width="49" height="6" />
+        <frame id="319:490" name="superhost / badge" x="16" y="16" width="88" height="25" hidden="true">
+          <text id="319:491" name="Superhost" x="8" y="4" width="68" height="17" />
+        </frame>
+      </frame>
+      <frame id="320:303" name="A-frame forest cabin" x="652" y="0" width="302" height="386.05279541015625">
+        <rounded-rectangle id="320:304" name="image" x="0" y="0" width="302" height="286.05279541015625" />
+        <frame id="320:305" name="heart" x="262" y="16" width="24" height="24" />
+        <frame id="320:307" name="Location / Dates" x="0" y="302.05279541015625" width="164" height="84">
+          <frame id="320:308" name="Info" x="0" y="0" width="164" height="59">
+            <text id="320:309" name="line 1" x="0" y="0" width="164" height="17" />
+            <text id="320:310" name="line 3" x="0" y="21" width="95" height="17" />
+            <text id="320:311" name="dates" x="0" y="42" width="75" height="17" />
+          </frame>
+          <frame id="320:312" name="price" x="0" y="67" width="70" height="17">
+            <text id="320:313" name="$289 night" x="0" y="0" width="70" height="17" />
+          </frame>
+        </frame>
+        <frame id="320:314" name="star / price" x="252" y="302.05279541015625" width="50" height="17">
+          <star id="320:315" name="Star 1" x="0" y="0.5" width="16" height="16" />
+          <text id="320:316" name="4.91" x="20" y="0" width="30" height="17" />
+        </frame>
+        <frame id="320:317" name="ellipses" x="126.5" y="272.05279541015625" width="49" height="6" />
+        <frame id="320:324" name="superhost / badge" x="16" y="16" width="88" height="25" hidden="true">
+          <text id="320:325" name="Superhost" x="8" y="4" width="72" height="17" />
+        </frame>
+      </frame>
+      <frame id="320:327" name="Mid-century pool house" x="978" y="0" width="302" height="386.05279541015625">
+        <rounded-rectangle id="320:328" name="image" x="0" y="0" width="302" height="286.05279541015625" />
+        <frame id="320:329" name="heart" x="262" y="16" width="24" height="24" />
+        <frame id="320:331" name="Location / Dates" x="0" y="302.05279541015625" width="161" height="84">
+          <frame id="320:332" name="Info" x="0" y="0" width="161" height="59">
+            <text id="320:333" name="line 1" x="0" y="0" width="161" height="17" />
+            <text id="320:334" name="line 3" x="0" y="21" width="100" height="17" />
+            <text id="320:335" name="dates" x="0" y="42" width="70" height="17" />
+          </frame>
+          <frame id="320:336" name="price" x="0" y="67" width="73" height="17">
+            <text id="320:337" name="$289 night" x="0" y="0" width="73" height="17" />
+          </frame>
+        </frame>
+        <frame id="320:338" name="star / price" x="252" y="302.05279541015625" width="50" height="17">
+          <star id="320:339" name="Star 1" x="0" y="0.5" width="16" height="16" />
+          <text id="320:340" name="4.91" x="20" y="0" width="30" height="17" />
+        </frame>
+        <frame id="320:341" name="ellipses" x="126.5" y="272.05279541015625" width="49" height="6" />
+        <frame id="320:348" name="superhost / badge" x="16" y="16" width="88" height="25" hidden="true">
+          <text id="320:349" name="Superhost" x="8" y="4" width="72" height="17" />
+        </frame>
+      </frame>
+    </frame>
+    <frame id="319:374" name="More places to stay" x="80" y="462.05279541015625" width="1280" height="386.05279541015625">
+      <frame id="320:351" name="Woodland hideaway" x="0" y="0" width="302" height="386.05279541015625">
+        <rounded-rectangle id="320:352" name="image" x="0" y="0" width="302" height="286.05279541015625" />
+        <frame id="320:353" name="heart" x="262" y="16" width="24" height="24" />
+        <frame id="320:355" name="Location / Dates" x="0" y="302.05279541015625" width="132" height="84">
+          <frame id="320:356" name="Info" x="0" y="0" width="132" height="59">
+            <text id="320:357" name="line 1" x="0" y="0" width="132" height="17" />
+            <text id="320:358" name="line 3" x="0" y="21" width="95" height="17" />
+            <text id="320:359" name="dates" x="0" y="42" width="70" height="17" />
+          </frame>
+          <frame id="320:360" name="price" x="0" y="67" width="72" height="17">
+            <text id="320:361" name="$289 night" x="0" y="0" width="72" height="17" />
+          </frame>
+        </frame>
+        <frame id="320:362" name="star / price" x="252" y="302.05279541015625" width="50" height="17">
+          <star id="320:363" name="Star 1" x="0" y="0.5" width="16" height="16" />
+          <text id="320:364" name="4.91" x="20" y="0" width="30" height="17" />
+        </frame>
+        <frame id="320:365" name="ellipses" x="126.5" y="272.05279541015625" width="49" height="6" />
+        <frame id="320:372" name="superhost / badge" x="16" y="16" width="88" height="25" hidden="true">
+          <text id="320:373" name="Superhost" x="8" y="4" width="72" height="17" />
+        </frame>
+      </frame>
+      <frame id="320:375" name="Desert adobe casita" x="326" y="0" width="302" height="386.05279541015625">
+        <rounded-rectangle id="320:376" name="image" x="0" y="0" width="302" height="286.05279541015625" />
+        <frame id="320:377" name="heart" x="262" y="16" width="24" height="24" />
+        <frame id="320:379" name="Location / Dates" x="0" y="302.05279541015625" width="159" height="84">
+          <frame id="320:380" name="Info" x="0" y="0" width="159" height="59">
+            <text id="320:381" name="line 1" x="0" y="0" width="159" height="17" />
+            <text id="320:382" name="line 3" x="0" y="21" width="99" height="17" />
+            <text id="320:383" name="dates" x="0" y="42" width="76" height="17" />
+          </frame>
+          <frame id="320:384" name="price" x="0" y="67" width="71" height="17">
+            <text id="320:385" name="$289 night" x="0" y="0" width="71" height="17" />
+          </frame>
+        </frame>
+        <frame id="320:386" name="star / price" x="253" y="302.05279541015625" width="49" height="17">
+          <star id="320:387" name="Star 1" x="0" y="0.5" width="16" height="16" />
+          <text id="320:388" name="4.91" x="20" y="0" width="29" height="17" />
+        </frame>
+        <frame id="320:389" name="ellipses" x="126.5" y="272.05279541015625" width="49" height="6" />
+        <frame id="320:396" name="superhost / badge" x="16" y="16" width="88" height="25" hidden="true">
+          <text id="320:397" name="Superhost" x="8" y="4" width="72" height="17" />
+        </frame>
+      </frame>
+      <frame id="320:399" name="Lakeside cabin" x="652" y="0" width="302" height="386.05279541015625">
+        <rounded-rectangle id="320:400" name="image" x="0" y="0" width="302" height="286.05279541015625" />
+        <frame id="320:401" name="heart" x="262" y="16" width="24" height="24" />
+        <frame id="320:403" name="Location / Dates" x="0" y="302.05279541015625" width="183" height="84">
+          <frame id="320:404" name="Info" x="0" y="0" width="183" height="59">
+            <text id="320:405" name="line 1" x="0" y="0" width="183" height="17" />
+            <text id="320:406" name="line 3" x="0" y="21" width="95" height="17" />
+            <text id="320:407" name="dates" x="0" y="42" width="62" height="17" />
+          </frame>
+          <frame id="320:408" name="price" x="0" y="67" width="72" height="17">
+            <text id="320:409" name="$289 night" x="0" y="0" width="72" height="17" />
+          </frame>
+        </frame>
+        <frame id="320:410" name="star / price" x="252" y="302.05279541015625" width="50" height="17">
+          <star id="320:411" name="Star 1" x="0" y="0.5" width="16" height="16" />
+          <text id="320:412" name="4.91" x="20" y="0" width="30" height="17" />
+        </frame>
+        <frame id="320:413" name="ellipses" x="126.5" y="272.05279541015625" width="49" height="6" />
+        <frame id="320:420" name="superhost / badge" x="16" y="16" width="88" height="25" hidden="true">
+          <text id="320:421" name="Superhost" x="8" y="4" width="72" height="17" />
+        </frame>
+      </frame>
+      <frame id="320:423" name="Countryside guesthouse" x="978" y="0" width="302" height="386.05279541015625">
+        <rounded-rectangle id="320:424" name="image" x="0" y="0" width="302" height="286.05279541015625" />
+        <frame id="320:425" name="heart" x="262" y="16" width="24" height="24" />
+        <frame id="320:427" name="Location / Dates" x="0" y="302.05279541015625" width="99" height="84">
+          <frame id="320:428" name="Info" x="0" y="0" width="99" height="59">
+            <text id="320:429" name="line 1" x="0" y="0" width="99" height="17" />
+            <text id="320:430" name="line 3" x="0" y="21" width="95" height="17" />
+            <text id="320:431" name="dates" x="0" y="42" width="76" height="17" />
+          </frame>
+          <frame id="320:432" name="price" x="0" y="67" width="71" height="17">
+            <text id="320:433" name="$289 night" x="0" y="0" width="71" height="17" />
+          </frame>
+        </frame>
+        <frame id="320:434" name="star / price" x="252" y="302.05279541015625" width="50" height="17">
+          <star id="320:435" name="Star 1" x="0" y="0.5" width="16" height="16" />
+          <text id="320:436" name="4.91" x="20" y="0" width="30" height="17" />
+        </frame>
+        <frame id="320:437" name="ellipses" x="126.5" y="272.05279541015625" width="49" height="6" />
+        <frame id="320:444" name="superhost / badge" x="16" y="16" width="88" height="25" hidden="true">
+          <text id="320:445" name="Superhost" x="8" y="4" width="72" height="17" />
+        </frame>
+      </frame>
+    </frame>
+    <frame id="321:2727" name="More places to stay" x="80" y="872.1055908203125" width="1280" height="386.05279541015625">
+      <frame id="321:2728" name="Woodland hideaway" x="0" y="0" width="302" height="386.05279541015625">
+        <rounded-rectangle id="321:2729" name="image" x="0" y="0" width="302" height="286.05279541015625" />
+        <frame id="321:2730" name="heart" x="262" y="16" width="24" height="24" />
+        <frame id="321:2732" name="Location / Dates" x="0" y="302.05279541015625" width="132" height="84">
+          <frame id="321:2733" name="Info" x="0" y="0" width="132" height="59">
+            <text id="321:2734" name="line 1" x="0" y="0" width="132" height="17" />
+            <text id="321:2735" name="line 3" x="0" y="21" width="95" height="17" />
+            <text id="321:2736" name="dates" x="0" y="42" width="70" height="17" />
+          </frame>
+          <frame id="321:2737" name="price" x="0" y="67" width="72" height="17">
+            <text id="321:2738" name="$289 night" x="0" y="0" width="72" height="17" />
+          </frame>
+        </frame>
+        <frame id="321:2739" name="star / price" x="252" y="302.05279541015625" width="50" height="17">
+          <star id="321:2740" name="Star 1" x="0" y="0.5" width="16" height="16" />
+          <text id="321:2741" name="4.91" x="20" y="0" width="30" height="17" />
+        </frame>
+        <frame id="321:2742" name="ellipses" x="126.5" y="272.05279541015625" width="49" height="6" />
+        <frame id="321:2749" name="superhost / badge" x="16" y="16" width="88" height="25" hidden="true">
+          <text id="321:2750" name="Superhost" x="8" y="4" width="72" height="17" />
+        </frame>
+      </frame>
+      <frame id="321:2751" name="Desert adobe casita" x="326" y="0" width="302" height="386.05279541015625">
+        <rounded-rectangle id="321:2752" name="image" x="0" y="0" width="302" height="286.05279541015625" />
+        <frame id="321:2753" name="heart" x="262" y="16" width="24" height="24" />
+        <frame id="321:2755" name="Location / Dates" x="0" y="302.05279541015625" width="159" height="84">
+          <frame id="321:2756" name="Info" x="0" y="0" width="159" height="59">
+            <text id="321:2757" name="line 1" x="0" y="0" width="159" height="17" />
+            <text id="321:2758" name="line 3" x="0" y="21" width="99" height="17" />
+            <text id="321:2759" name="dates" x="0" y="42" width="76" height="17" />
+          </frame>
+          <frame id="321:2760" name="price" x="0" y="67" width="71" height="17">
+            <text id="321:2761" name="$289 night" x="0" y="0" width="71" height="17" />
+          </frame>
+        </frame>
+        <frame id="321:2762" name="star / price" x="253" y="302.05279541015625" width="49" height="17">
+          <star id="321:2763" name="Star 1" x="0" y="0.5" width="16" height="16" />
+          <text id="321:2764" name="4.91" x="20" y="0" width="29" height="17" />
+        </frame>
+        <frame id="321:2765" name="ellipses" x="126.5" y="272.05279541015625" width="49" height="6" />
+        <frame id="321:2772" name="superhost / badge" x="16" y="16" width="88" height="25" hidden="true">
+          <text id="321:2773" name="Superhost" x="8" y="4" width="72" height="17" />
+        </frame>
+      </frame>
+      <frame id="321:2774" name="Lakeside cabin" x="652" y="0" width="302" height="386.05279541015625">
+        <rounded-rectangle id="321:2775" name="image" x="0" y="0" width="302" height="286.05279541015625" />
+        <frame id="321:2776" name="heart" x="262" y="16" width="24" height="24" />
+        <frame id="321:2778" name="Location / Dates" x="0" y="302.05279541015625" width="183" height="84">
+          <frame id="321:2779" name="Info" x="0" y="0" width="183" height="59">
+            <text id="321:2780" name="line 1" x="0" y="0" width="183" height="17" />
+            <text id="321:2781" name="line 3" x="0" y="21" width="95" height="17" />
+            <text id="321:2782" name="dates" x="0" y="42" width="62" height="17" />
+          </frame>
+          <frame id="321:2783" name="price" x="0" y="67" width="72" height="17">
+            <text id="321:2784" name="$289 night" x="0" y="0" width="72" height="17" />
+          </frame>
+        </frame>
+        <frame id="321:2785" name="star / price" x="252" y="302.05279541015625" width="50" height="17">
+          <star id="321:2786" name="Star 1" x="0" y="0.5" width="16" height="16" />
+          <text id="321:2787" name="4.91" x="20" y="0" width="30" height="17" />
+        </frame>
+        <frame id="321:2788" name="ellipses" x="126.5" y="272.05279541015625" width="49" height="6" />
+        <frame id="321:2795" name="superhost / badge" x="16" y="16" width="88" height="25" hidden="true">
+          <text id="321:2796" name="Superhost" x="8" y="4" width="72" height="17" />
+        </frame>
+      </frame>
+      <frame id="321:2797" name="Countryside guesthouse" x="978" y="0" width="302" height="386.05279541015625">
+        <rounded-rectangle id="321:2798" name="image" x="0" y="0" width="302" height="286.05279541015625" />
+        <frame id="321:2799" name="heart" x="262" y="16" width="24" height="24" />
+        <frame id="321:2801" name="Location / Dates" x="0" y="302.05279541015625" width="99" height="84">
+          <frame id="321:2802" name="Info" x="0" y="0" width="99" height="59">
+            <text id="321:2803" name="line 1" x="0" y="0" width="99" height="17" />
+            <text id="321:2804" name="line 3" x="0" y="21" width="95" height="17" />
+            <text id="321:2805" name="dates" x="0" y="42" width="76" height="17" />
+          </frame>
+          <frame id="321:2806" name="price" x="0" y="67" width="71" height="17">
+            <text id="321:2807" name="$289 night" x="0" y="0" width="71" height="17" />
+          </frame>
+        </frame>
+        <frame id="321:2808" name="star / price" x="252" y="302.05279541015625" width="50" height="17">
+          <star id="321:2809" name="Star 1" x="0" y="0.5" width="16" height="16" />
+          <text id="321:2810" name="4.91" x="20" y="0" width="30" height="17" />
+        </frame>
+        <frame id="321:2811" name="ellipses" x="126.5" y="272.05279541015625" width="49" height="6" />
+        <frame id="321:2818" name="superhost / badge" x="16" y="16" width="88" height="25" hidden="true">
+          <text id="321:2819" name="Superhost" x="8" y="4" width="72" height="17" />
+        </frame>
+      </frame>
+    </frame>
+  </frame>
+  <frame id="319:127" name="Footer" x="0" y="2099.158447265625" width="1440" height="996">
+    <frame id="323:99" name="Inspiration for future getaways" x="80" y="48" width="1280" height="277">
+      <text id="323:100" name="Inspiration for future getaways" x="0" y="0" width="328" height="28" />
+      <frame id="323:101" name="Getaway categories" x="0" y="52" width="1280" height="33.000003814697266">
+        <instance id="323:102" name="Popular" x="0" y="0" width="52" height="33.000003814697266" />
+        <instance id="323:106" name="Coastal" x="84" y="0" width="52" height="17" />
+        <instance id="323:110" name="Historic" x="168" y="0" width="53" height="17" />
+        <instance id="323:114" name="Islands" x="253" y="0" width="49" height="17" />
+        <instance id="323:118" name="Lakes" x="334" y="0" width="40" height="17" />
+        <instance id="323:122" name="Things to do" x="406" y="0" width="85" height="17" />
+      </frame>
+      <frame id="323:126" name="Getaway destinations" x="0" y="109" width="1280" height="168">
+        <frame id="323:127" name="Destination row 1" x="0" y="0" width="1280" height="40">
+          <frame id="323:128" name="Valencia" x="0" y="0" width="193.3333282470703" height="40">
+            <instance id="323:129" name="Valencia" x="0" y="0" width="58" height="20" />
+            <text id="323:131" name="Flat rentals" x="0" y="20" width="193.3333282470703" height="20" />
+          </frame>
+          <frame id="323:132" name="New York City" x="217.3333282470703" y="0" width="193.33334350585938" height="40">
+            <instance id="323:133" name="New York City" x="0" y="0" width="96" height="20" />
+            <text id="323:135" name="Flat rentals" x="0" y="20" width="193.33334350585938" height="20" />
+          </frame>
+          <frame id="323:136" name="Funchal" x="434.66668701171875" y="0" width="193.33334350585938" height="40">
+            <instance id="323:137" name="Funchal" x="0" y="0" width="54" height="20" />
+            <text id="323:139" name="Cottage rentals" x="0" y="20" width="193.33334350585938" height="20" />
+          </frame>
+          <frame id="323:140" name="London" x="652" y="0" width="193.3333282470703" height="40">
+            <instance id="323:141" name="London" x="0" y="0" width="51" height="20" />
+            <text id="323:143" name="Flat rentals" x="0" y="20" width="193.3333282470703" height="20" />
+          </frame>
+          <frame id="323:144" name="Barcelona" x="869.3333129882812" y="0" width="193.33334350585938" height="40">
+            <instance id="323:145" name="Barcelona" x="0" y="0" width="68" height="20" />
+            <text id="323:147" name="Holiday rentals" x="0" y="20" width="193.33334350585938" height="20" />
+          </frame>
+          <frame id="323:148" name="Playa Blanca" x="1086.6666259765625" y="0" width="193.33334350585938" height="40">
+            <instance id="323:149" name="Playa Blanca" x="0" y="0" width="86" height="20" />
+            <text id="323:151" name="Villa rentals" x="0" y="20" width="193.33334350585938" height="20" />
+          </frame>
+        </frame>
+        <frame id="323:152" name="Destination row 2" x="0" y="64" width="1280" height="40">
+          <frame id="323:153" name="Marbella" x="0" y="0" width="193.3333282470703" height="40">
+            <instance id="323:154" name="Marbella" x="0" y="0" width="59" height="20" />
+            <text id="323:156" name="Villa rentals" x="0" y="20" width="193.3333282470703" height="20" />
+          </frame>
+          <frame id="323:157" name="Tenby" x="217.3333282470703" y="0" width="193.33334350585938" height="40">
+            <instance id="323:158" name="Tenby" x="0" y="0" width="42" height="20" />
+            <text id="323:160" name="Holiday rentals" x="0" y="20" width="193.33334350585938" height="20" />
+          </frame>
+          <frame id="323:161" name="Tignes" x="434.66668701171875" y="0" width="193.33334350585938" height="40">
+            <instance id="323:162" name="Tignes" x="0" y="0" width="47" height="20" />
+            <text id="323:164" name="Serviced apartment rentals" x="0" y="20" width="193.33334350585938" height="20" />
+          </frame>
+          <frame id="323:165" name="Seville" x="652" y="0" width="193.3333282470703" height="40">
+            <instance id="323:166" name="Seville" x="0" y="0" width="45" height="20" />
+            <text id="323:168" name="Serviced apartment rentals" x="0" y="20" width="193.3333282470703" height="20" />
+          </frame>
+          <frame id="323:169" name="Bath" x="869.3333129882812" y="0" width="193.33334350585938" height="40">
+            <instance id="323:170" name="Bath" x="0" y="0" width="32" height="20" />
+            <text id="323:172" name="Flat rentals" x="0" y="20" width="193.33334350585938" height="20" />
+          </frame>
+          <frame id="323:173" name="Newcastle upon Tyne" x="1086.6666259765625" y="0" width="193.33334350585938" height="40">
+            <instance id="323:174" name="Newcastle upon Tyne" x="0" y="0" width="146" height="20" />
+            <text id="323:176" name="Cabin rentals" x="0" y="20" width="193.33334350585938" height="20" />
+          </frame>
+        </frame>
+        <frame id="323:177" name="Destination row 3" x="0" y="128" width="1280" height="40">
+          <frame id="323:178" name="St Ives" x="0" y="0" width="193.3333282470703" height="40">
+            <instance id="323:179" name="St Ives" x="0" y="0" width="46" height="20" />
+            <text id="323:181" name="Holiday rentals" x="0" y="20" width="193.3333282470703" height="20" />
+          </frame>
+          <frame id="323:182" name="Scarborough" x="217.3333282470703" y="0" width="193.33334350585938" height="40">
+            <instance id="323:183" name="Scarborough" x="0" y="0" width="88" height="20" />
+            <text id="323:185" name="Flat rentals" x="0" y="20" width="193.33334350585938" height="20" />
+          </frame>
+          <frame id="323:186" name="Costa del Sol" x="434.66668701171875" y="0" width="193.33334350585938" height="40">
+            <instance id="323:187" name="Costa del Sol" x="0" y="0" width="89" height="20" />
+            <text id="323:189" name="Flat rentals" x="0" y="20" width="193.33334350585938" height="20" />
+          </frame>
+          <frame id="323:190" name="Athens" x="652" y="0" width="193.3333282470703" height="40">
+            <instance id="323:191" name="Athens" x="0" y="0" width="49" height="20" />
+            <text id="323:193" name="Pet-friendly rentals" x="0" y="20" width="193.3333282470703" height="20" />
+          </frame>
+          <frame id="323:194" name="Glasgow" x="869.3333129882812" y="0" width="193.33334350585938" height="40">
+            <instance id="323:195" name="Glasgow" x="0" y="0" width="59" height="20" />
+            <text id="323:197" name="Villa rentals" x="0" y="20" width="193.33334350585938" height="20" />
+          </frame>
+          <frame id="323:198" name="More destinations" x="1086.6666259765625" y="0" width="193.33334350585938" height="17">
+            <instance id="323:199" name="Show more destinations" x="0" y="0" width="96" height="17" />
+          </frame>
+        </frame>
+      </frame>
+    </frame>
+    <frame id="323:204" name="Support, hosting and Airbnb" x="80" y="389" width="1280" height="424">
+      <frame id="323:205" name="Support" x="0" y="0" width="410.6666564941406" height="280">
+        <text id="323:206" name="Support" x="0" y="0" width="55" height="20" />
+        <frame id="323:207" name="Support links" x="0" y="44" width="410.6666564941406" height="236">
+          <instance id="323:208" name="Help Centre" x="0" y="0" width="80" height="20" />
+          <instance id="323:210" name="Get help with a safety issue" x="0" y="36" width="183" height="20" />
+          <instance id="323:212" name="AirCover" x="0" y="72" width="58" height="20" />
+          <instance id="323:214" name="Anti-discrimination" x="0" y="108" width="125" height="20" />
+          <instance id="323:216" name="Disability support" x="0" y="144" width="116" height="20" />
+          <instance id="323:218" name="Cancellation options" x="0" y="180" width="135" height="20" />
+          <instance id="323:220" name="Report neighbourhood concern" x="0" y="216" width="207" height="20" />
+        </frame>
+      </frame>
+      <frame id="323:222" name="Hosting" x="434.6666564941406" y="0" width="410.66668701171875" height="424">
+        <text id="323:223" name="Hosting" x="0" y="0" width="53" height="20" />
+        <frame id="323:224" name="Hosting links" x="0" y="44" width="410.66668701171875" height="380">
+          <instance id="323:225" name="Airbnb your home" x="0" y="0" width="118" height="20" />
+          <instance id="323:227" name="Airbnb your hotel" x="0" y="36" width="114" height="20" />
+          <instance id="323:229" name="Airbnb your experience" x="0" y="72" width="154" height="20" />
+          <instance id="323:231" name="Airbnb your service" x="0" y="108" width="129" height="20" />
+          <instance id="323:233" name="AirCover for Hosts" x="0" y="144" width="122" height="20" />
+          <instance id="323:235" name="Hosting resources" x="0" y="180" width="121" height="20" />
+          <instance id="323:237" name="Community Centre" x="0" y="216" width="125" height="20" />
+          <instance id="323:239" name="Hosting responsibly" x="0" y="252" width="132" height="20" />
+          <instance id="323:241" name="Join a free hosting class" x="0" y="288" width="161" height="20" />
+          <instance id="323:243" name="Find a co-host" x="0" y="324" width="96" height="20" />
+          <instance id="323:245" name="Refer a host" x="0" y="360" width="80" height="20" />
+        </frame>
+      </frame>
+      <frame id="323:247" name="Airbnb" x="869.3333740234375" y="0" width="410.66668701171875" height="316">
+        <text id="323:248" name="Airbnb" x="0" y="0" width="46" height="20" />
+        <frame id="323:249" name="Airbnb links" x="0" y="44" width="410.66668701171875" height="272">
+          <instance id="323:250" name="2026 Summer Release" x="0" y="0" width="149" height="20" />
+          <instance id="323:252" name="Newsroom" x="0" y="36" width="72" height="20" />
+          <instance id="323:254" name="Careers" x="0" y="72" width="52" height="20" />
+          <instance id="323:256" name="Investors" x="0" y="108" width="61" height="20" />
+          <instance id="323:258" name="Gift cards" x="0" y="144" width="65" height="20" />
+          <instance id="323:260" name="Refer a friend to try experiences" x="0" y="180" width="214" height="20" />
+          <instance id="323:262" name="Refer a friend to try services" x="0" y="216" width="189" height="20" />
+          <instance id="323:264" name="Airbnb.org emergency stays" x="0" y="252" width="187" height="20" />
+        </frame>
+      </frame>
+    </frame>
+    <frame id="323:266" name="Legal and preferences" x="80" y="877" width="1280" height="87">
+      <frame id="323:267" name="Copyright and locale" x="0" y="25" width="1280" height="20">
+        <text id="323:268" name="© 2026 Airbnb, Inc." x="0" y="0" width="131" height="20" />
+        <frame id="323:269" name="Language, currency and social" x="877" y="0" width="403" height="20">
+          <frame id="323:302" name="Language" x="0" y="2" width="16" height="16" />
+          <instance id="323:306" name="English (GB)" x="40" y="0" width="84" height="20" />
+          <instance id="323:308" name="£ GBP" x="148" y="0" width="42" height="20" />
+          <instance id="323:310" name="Facebook" x="214" y="0" width="66" height="20" />
+          <instance id="323:312" name="X" x="304" y="0" width="9" height="20" />
+          <instance id="323:314" name="Instagram" x="337" y="0" width="66" height="20" />
+        </frame>
+      </frame>
+      <frame id="323:316" name="UK legal links" x="0" y="69" width="1280" height="18">
+        <instance id="323:317" name="Privacy" x="0" y="0" width="42" height="18" />
+        <instance id="323:319" name="Terms" x="58" y="0" width="36" height="18" />
+        <instance id="323:321" name="UK Modern Slavery Act" x="110" y="0" width="132" height="18" />
+        <instance id="323:323" name="Company details" x="258" y="0" width="95" height="18" />
+        <instance id="323:325" name="Airbnb UK Limited S.172 Statement" x="369" y="0" width="199" height="18" />
+        <instance id="323:327" name="Airbnb Payments UK Limited S.172 Statement" x="584" y="0" width="259" height="18" />
+        <instance id="323:329" name="Airbnb Payments UK Limited Corporate Governance Statement" x="859" y="0" width="358" height="18" />
+      </frame>
+    </frame>
+  </frame>
+</frame>
+IMPORTANT: After you call this tool, you MUST call get_design_context if trying to implement the design, since this tool only returns metadata. If you do not call get_design_context, the agent will not be able to implement the design.
+IMPORTANT: Inform the user that

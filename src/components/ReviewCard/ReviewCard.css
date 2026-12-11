@@ -1,0 +1,113 @@
+.ds-review-card {
+  display: flex;
+  flex-direction: column;
+  border: var(--border-width-thin) solid var(--color-border);
+  border-radius: var(--radius-md);
+  font-family: var(--font-sans);
+  background: var(--color-surface-raised);
+  color: var(--color-text);
+}
+
+.ds-review-card--wide {
+  padding: calc(var(--spacing) * 4);
+  gap: calc(var(--spacing) * 2);
+}
+
+.ds-review-card--compact {
+  max-width: calc(var(--spacing) * 77);
+  min-height: calc(var(--spacing) * 49);
+  padding: calc(var(--spacing) * 4);
+  gap: calc(var(--spacing) * 3);
+}
+
+.ds-review-card__header {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--spacing) * 2);
+}
+
+.ds-review-card__name {
+  font-size: var(--text-body-1);
+  font-weight: var(--font-weight-type-body-copy-18pt-semibold);
+  line-height: var(--leading-tight);
+  color: var(--color-text);
+}
+
+.ds-review-card__stars {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  color: var(--color-text);
+}
+
+.ds-review-card__star {
+  display: inline-flex;
+  width: calc(var(--spacing) * 4);
+  height: calc(var(--spacing) * 4);
+  color: var(--color-border);
+}
+
+.ds-review-card__star--filled {
+  color: var(--color-text);
+}
+
+.ds-review-card__text {
+  margin: 0;
+  font-size: var(--text-body-2);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--leading-normal);
+  color: var(--color-text-secondary);
+}
+
+/* ── Breakdown variant ── */
+.ds-review-card--breakdown {
+  gap: calc(var(--spacing) * 3);
+  border: none;
+  background: transparent;
+  padding: 0;
+}
+
+.ds-review-card__ratings {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--spacing) * 2);
+}
+
+.ds-review-card__rating-row {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--spacing) * 2);
+}
+
+.ds-review-card__rating-label {
+  flex: 0 0 auto;
+  min-width: calc(var(--spacing) * 20);
+  font-size: var(--text-body-2);
+  font-weight: var(--font-weight-regular);
+  color: var(--color-text);
+}
+
+.ds-review-card__bar-track {
+  width: calc(var(--spacing) * 30);
+  height: calc(var(--spacing) * 1);
+  background: var(--color-border);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+}
+
+.ds-review-card__bar-fill {
+  display: block;
+  height: 100%;
+  background: var(--color-text);
+  border-radius: var(--radius-sm);
+  transition: width var(--duration-normal) var(--ease-standard);
+}
+
+.ds-review-card__rating-value {
+  flex: 0 0 auto;
+  min-width: calc(var(--spacing) * 6);
+  font-size: var(--text-body-2);
+  font-weight: var(--font-weight-type-body-copy-18pt-semibold);
+  color: var(--color-text);
+  text-align: right;
+}

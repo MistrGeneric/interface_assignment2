@@ -1,0 +1,51 @@
+.ds-text {
+  margin: 0;
+  font-family: var(--font-sans);
+}
+
+.ds-text--body {
+  font-size: var(--text-body-1);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--leading-normal);
+}
+
+.ds-text--body-sm {
+  font-size: var(--text-body-2);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--leading-normal);
+}
+
+.ds-text--label {
+  font-size: calc(var(--spacing) * 3.5);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--leading-normal);
+}
+
+.ds-text--title {
+  font-size: var(--text-title);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--leading-tight);
+}
+
+.ds-text--heading {
+  font-size: calc(var(--spacing) * 6);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--leading-tight);
+}
+
+.ds-text--display {
+  font-size: calc(var(--spacing) * 10);
+  font-weight: var(--font-weight-bold);
+  line-height: var(--leading-tight);
+}
+
+.ds-text--divider {
+  display: block;
+  width: 100%;
+  padding-top: calc(var(--spacing) * 6);
+  border-top: var(--border-width-thin) solid var(--color-border);
+}
+
+.ds-text--default { color: var(--color-text); }
+.ds-text--secondary { color: var(--color-text-secondary); }
+.ds-text--inverse { color: var(--color-on-primary); }

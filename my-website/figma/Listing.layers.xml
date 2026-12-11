@@ -1,0 +1,379 @@
+Currently selected nodes:
+- 325:481: Where you’ll sleep
+
+
+<frame id="325:193" name="Airbnb · Listing detail" x="786" y="-431" width="1440" height="3517.47900390625">
+  <frame id="325:194" name="Main navigation" x="0" y="0" width="1440" height="81">
+    <instance id="325:195" name="Login" x="1111" y="21" width="249" height="38" />
+    <instance id="325:196" name="Logo" x="80" y="21" width="102" height="32" />
+    <instance id="325:197" name="Search stays" x="544" y="17" width="352" height="48" />
+  </frame>
+  <frame id="325:208" name="Property photos" x="0" y="145" width="1440" height="587.4788818359375">
+    <frame id="325:435" name="Listing title and actions" x="80" y="0" width="1280" height="35">
+      <text id="325:436" name="Desert retreat with mountain views" x="0" y="0" width="476" height="35" />
+      <frame id="325:437" name="Share and save" x="1127" y="7.5" width="153" height="20">
+        <frame id="327:438" name="Share action" x="0" y="0" width="68" height="20">
+          <frame id="327:439" name="Share icon" x="0" y="0" width="20" height="20">
+            <frame id="327:444" name="Share arrow" x="0" y="0" width="20" height="20">
+              <frame id="327:466" name="Frame" x="0" y="0" width="20" height="20" />
+            </frame>
+          </frame>
+          <instance id="325:438" name="Share" x="28" y="1.5" width="40" height="17" />
+        </frame>
+        <frame id="327:440" name="Save action" x="92" y="0" width="61" height="20">
+          <frame id="327:441" name="Save heart" x="0" y="0" width="20" height="20" />
+          <instance id="325:440" name="Save" x="28" y="1.5" width="33" height="17" />
+        </frame>
+      </frame>
+    </frame>
+    <frame id="325:442" name="Rating and location" x="80" y="59" width="1280" height="18">
+      <frame id="325:443" name="Rated 4.98" x="0" y="0.5" width="50" height="17">
+        <star id="325:444" name="Star 1" x="0" y="0.5" width="16" height="16" />
+        <text id="325:445" name="4.91" x="20" y="0" width="30" height="17" />
+      </frame>
+      <instance id="325:446" name="128 reviews" x="66" y="0.5" width="81" height="17" />
+      <text id="325:448" name="·" x="163" y="0" width="4" height="18" />
+      <instance id="325:449" name="Joshua Tree, California, United States" x="183" y="0.5" width="255" height="17" />
+    </frame>
+    <frame id="325:451" name="Property photo gallery" x="80" y="101" width="1280" height="486.4788818359375">
+      <rounded-rectangle id="325:452" name="Desert house exterior" x="0" y="0" width="628" height="486.4788818359375" />
+      <frame id="325:453" name="Interior and outdoor photos" x="652" y="0" width="628" height="486.4788818359375">
+        <frame id="325:454" name="Living spaces" x="0" y="0" width="628" height="231.23944091796875">
+          <rounded-rectangle id="325:455" name="Living room" x="0" y="0" width="302" height="231.23944091796875" />
+          <rounded-rectangle id="325:456" name="Bedroom" x="326" y="0" width="302" height="231.23944091796875" />
+        </frame>
+        <frame id="325:457" name="Kitchen and patio" x="0" y="255.23944091796875" width="628" height="231.23944091796875">
+          <rounded-rectangle id="325:458" name="Kitchen" x="0" y="0" width="302" height="231.23944091796875" />
+          <rounded-rectangle id="325:459" name="Private patio" x="326" y="0" width="302" height="231.23944091796875" />
+        </frame>
+      </frame>
+      <instance id="325:460" name="Show all photos" x="1116" y="422.4788818359375" width="148" height="48" />
+    </frame>
+  </frame>
+  <frame id="325:209" name="Stay details and booking" x="0" y="796.4788818359375" width="1440" height="1068">
+    <frame id="325:462" name="Property information" x="80" y="0" width="843" height="1068">
+      <frame id="325:463" name="Entire home overview" x="0" y="0" width="843" height="176">
+        <text id="325:464" name="Entire home in Joshua Tree, California" x="0" y="0" width="402" height="28" />
+        <text id="325:465" name="4 guests · 2 bedrooms · 2 beds · 1 bathroom" x="0" y="36" width="333" height="24" />
+        <text id="325:466" name="Hosted by Maya · Superhost · 4 years hosting" x="0" y="68" width="301" height="20" />
+        <instance id="325:467" name="Desert getaway highlight" x="0" y="96" width="843" height="80" />
+      </frame>
+      <frame id="325:475" name="About this space" x="0" y="240" width="843" height="213">
+        <text id="325:476" name="About this space" x="0" y="0" width="180" height="28" />
+        <text id="325:477" name="Slow down in a light-filled desert hideaway, surrounded by Joshua trees and sweeping mountain views. This two-bedroom home pairs warm natural materials with the comfort of a private retreat. Spend mornings on the patio, cook together in the open kitchen, and watch the desert change colour at sunset. Joshua Tree National Park and the town’s cafés are a short drive away." x="0" y="52" width="843" height="120" />
+        <instance id="325:478" name="Show more" x="0" y="196" width="76" height="17" />
+      </frame>
+      <frame id="325:480" name="Where you’ll sleep" x="0" y="517" width="843" height="195">
+        <text id="325:481" name="Where you’ll sleep" x="0" y="0" width="195" height="28" />
+        <frame id="325:482" name="Bedrooms" x="0" y="52" width="843" height="143">
+          <instance id="325:483" name="Bedroom 1" x="0" y="0" width="207" height="143" />
+          <instance id="325:499" name="Bedroom 2" x="231" y="0" width="207" height="143" />
+        </frame>
+      </frame>
+      <frame id="325:515" name="Amenities" x="0" y="776" width="843" height="292">
+        <text id="325:516" name="What this place offers" x="0" y="0" width="235" height="28" />
+        <frame id="325:517" name="Included amenities" x="0" y="52" width="843" height="168">
+          <frame id="325:518" name="Amenities row 1" x="0" y="0" width="843" height="24">
+            <frame id="325:519" name="Kitchen" x="0" y="0" width="409.5" height="24">
+              <frame id="328:438" name="Kitchen icon" x="0" y="0" width="24" height="24">
+                <frame id="328:448" name="Kitchen outline" x="0" y="0" width="24" height="24">
+                  <frame id="328:483" name="Frame" x="0" y="0" width="24" height="24" />
+                </frame>
+              </frame>
+              <instance id="325:520" name="Kitchen" x="36" y="3.5" width="53" height="17" />
+            </frame>
+            <frame id="325:522" name="Wifi" x="433.5" y="0" width="409.5" height="24">
+              <frame id="328:439" name="Wifi icon" x="0" y="0" width="24" height="24">
+                <frame id="328:489" name="Wifi outline" x="0" y="0" width="24" height="24">
+                  <frame id="328:529" name="Frame" x="0" y="0" width="24" height="24" />
+                </frame>
+              </frame>
+              <instance id="325:523" name="Wifi" x="36" y="3.5" width="27" height="17" />
+            </frame>
+          </frame>
+          <frame id="325:525" name="Amenities row 2" x="0" y="48" width="843" height="24">
+            <frame id="325:526" name="Free parking on premises" x="0" y="0" width="409.5" height="24">
+              <frame id="328:440" name="Free parking on premises icon" x="0" y="0" width="24" height="24">
+                <frame id="328:537" name="Free parking on premises outline" x="0" y="0" width="24" height="24">
+                  <frame id="328:617" name="Frame" x="0" y="0" width="24" height="24" />
+                </frame>
+              </frame>
+              <instance id="325:527" name="Free parking on premises" x="36" y="3.5" width="171" height="17" />
+            </frame>
+            <frame id="325:529" name="Air conditioning" x="433.5" y="0" width="409.5" height="24">
+              <frame id="328:441" name="Air conditioning icon" x="0" y="0" width="24" height="24">
+                <frame id="328:626" name="Air conditioning outline" x="0" y="0" width="24" height="24">
+                  <frame id="328:697" name="Frame" x="0" y="0" width="24" height="24" />
+                </frame>
+              </frame>
+              <instance id="325:530" name="Air conditioning" x="36" y="3.5" width="108" height="17" />
+            </frame>
+          </frame>
+          <frame id="325:532" name="Amenities row 3" x="0" y="96" width="843" height="24">
+            <frame id="325:533" name="Dedicated workspace" x="0" y="0" width="409.5" height="24">
+              <frame id="328:442" name="Dedicated workspace icon" x="0" y="0" width="24" height="24">
+                <frame id="328:704" name="Dedicated workspace outline" x="0" y="0" width="24" height="24">
+                  <frame id="328:739" name="Frame" x="0" y="0" width="24" height="24" />
+                </frame>
+              </frame>
+              <instance id="325:534" name="Dedicated workspace" x="36" y="3.5" width="148" height="17" />
+            </frame>
+            <frame id="325:536" name="Private patio" x="433.5" y="0" width="409.5" height="24">
+              <frame id="328:443" name="Private patio icon" x="0" y="0" width="24" height="24">
+                <frame id="328:744" name="Private patio outline" x="0" y="0" width="24" height="24">
+                  <frame id="328:817" name="Frame" x="0" y="0" width="24" height="24" />
+                </frame>
+              </frame>
+              <instance id="325:537" name="Private patio" x="36" y="3.5" width="86" height="17" />
+            </frame>
+          </frame>
+          <frame id="325:539" name="Amenities row 4" x="0" y="144" width="843" height="24">
+            <frame id="325:540" name="Mountain views" x="0" y="0" width="409.5" height="24">
+              <frame id="328:444" name="Mountain views icon" x="0" y="0" width="24" height="24">
+                <frame id="328:826" name="Mountain views outline" x="0" y="0" width="24" height="24">
+                  <frame id="328:849" name="Frame" x="0" y="0" width="24" height="24" />
+                </frame>
+              </frame>
+              <instance id="325:541" name="Mountain views" x="36" y="3.5" width="107" height="17" />
+            </frame>
+            <frame id="325:543" name="Outdoor dining area" x="433.5" y="0" width="409.5" height="24">
+              <frame id="328:445" name="Outdoor dining area icon" x="0" y="0" width="24" height="24">
+                <frame id="328:855" name="Outdoor dining area outline" x="0" y="0" width="24" height="24">
+                  <frame id="328:911" name="Frame" x="0" y="0" width="24" height="24" />
+                </frame>
+              </frame>
+              <instance id="325:544" name="Outdoor dining area" x="36" y="3.5" width="135" height="17" />
+            </frame>
+          </frame>
+        </frame>
+        <instance id="325:546" name="Show all 24 amenities" x="0" y="244" width="185" height="48" />
+      </frame>
+    </frame>
+    <frame id="325:548" name="Reservation" x="987" y="0" width="373" height="580">
+      <instance id="325:549" name="Reserve your desert retreat" x="0" y="0" width="373" height="532" />
+      <text id="325:588" name="Prices shown in USD." x="0" y="556" width="120" height="24" />
+    </frame>
+  </frame>
+  <frame id="325:210" name="Guest reviews" x="0" y="1928.4788818359375" width="1440" height="196">
+    <frame id="325:589" name="Guest rating overview" x="80" y="0" width="843" height="189">
+      <text id="325:590" name="★ 4.98 · 128 reviews" x="0" y="0" width="222" height="28" />
+      <text id="325:591" name="A peaceful place to return to" x="0" y="52" width="248" height="24" />
+      <text id="325:592" name="Guests especially appreciate the easy check-in, thoughtful details and quiet desert setting. Make yourself at home, take in the views and enjoy a slower pace." x="0" y="100" width="843" height="48" />
+      <instance id="325:593" name="Show all 128 reviews" x="0" y="172" width="141" height="17" />
+    </frame>
+    <instance id="325:595" name="Guest review category ratings" x="1051" y="0" width="254" height="196" />
+  </frame>
+  <frame id="325:211" name="Things to know" x="0" y="2188.47900390625" width="1440" height="269">
+    <text id="325:638" name="Things to know" x="80" y="0" width="163" height="28" />
+    <frame id="325:639" name="Stay information" x="80" y="52" width="1280" height="217">
+      <frame id="325:640" name="House rules" x="0" y="0" width="410.6666564941406" height="217">
+        <text id="325:641" name="House rules" x="0" y="0" width="93" height="24" />
+        <frame id="329:438" name="Check-in after 3:00 pm" x="0" y="40" width="410.6666564941406" height="24">
+          <frame id="329:439" name="Check-in after 3:00 pm icon" x="0" y="0" width="24" height="24">
+            <frame id="329:447" name="Check-in after 3:00 pm outline" x="0" y="0" width="24" height="24">
+              <frame id="329:469" name="Frame" x="0" y="0" width="24" height="24" />
+            </frame>
+          </frame>
+          <text id="325:642" name="Check-in after 3:00 pm" x="36" y="0" width="374.6666564941406" height="24" />
+        </frame>
+        <frame id="329:440" name="Checkout before 11:00 am" x="0" y="80" width="410.6666564941406" height="24">
+          <frame id="329:441" name="Checkout before 11:00 am icon" x="0" y="0" width="24" height="24">
+            <frame id="329:476" name="Checkout before 11:00 am outline" x="0" y="0" width="24" height="24">
+              <frame id="329:502" name="Frame" x="0" y="0" width="24" height="24" />
+            </frame>
+          </frame>
+          <text id="325:643" name="Checkout before 11:00 am" x="36" y="0" width="374.6666564941406" height="24" />
+        </frame>
+        <frame id="329:442" name="4 guests maximum" x="0" y="120" width="410.6666564941406" height="24">
+          <frame id="329:443" name="4 guests maximum icon" x="0" y="0" width="24" height="24">
+            <frame id="329:509" name="4 guests maximum outline" x="0" y="0" width="24" height="24">
+              <frame id="329:554" name="Frame" x="0" y="0" width="24" height="24" />
+            </frame>
+          </frame>
+          <text id="325:644" name="4 guests maximum" x="36" y="0" width="374.6666564941406" height="24" />
+        </frame>
+        <frame id="329:444" name="No smoking" x="0" y="160" width="410.6666564941406" height="24">
+          <frame id="329:445" name="No smoking icon" x="0" y="0" width="24" height="24">
+            <frame id="329:562" name="No smoking outline" x="0" y="0" width="24" height="24">
+              <frame id="329:619" name="Frame" x="0" y="0" width="24" height="24" />
+            </frame>
+          </frame>
+          <text id="325:645" name="No smoking" x="36" y="0" width="374.6666564941406" height="24" />
+        </frame>
+        <instance id="325:646" name="Show more" x="0" y="200" width="76" height="17" />
+      </frame>
+      <frame id="325:648" name="Safety &amp; property" x="434.6666564941406" y="0" width="410.66668701171875" height="177">
+        <text id="325:649" name="Safety &amp; property" x="0" y="0" width="136" height="24" />
+        <text id="325:650" name="Smoke alarm" x="0" y="40" width="410.66668701171875" height="24" />
+        <text id="325:651" name="Carbon monoxide alarm" x="0" y="80" width="410.66668701171875" height="24" />
+        <text id="325:652" name="Wildlife may be present outdoors" x="0" y="120" width="410.66668701171875" height="24" />
+        <instance id="325:653" name="Show more" x="0" y="160" width="76" height="17" />
+      </frame>
+      <frame id="325:655" name="Cancellation policy" x="869.3333740234375" y="0" width="410.66668701171875" height="137">
+        <text id="325:656" name="Cancellation policy" x="0" y="0" width="148" height="24" />
+        <text id="325:657" name="Free cancellation before 5 November." x="0" y="40" width="410.66668701171875" height="24" />
+        <text id="325:658" name="Review the full policy before you reserve." x="0" y="80" width="410.66668701171875" height="24" />
+        <instance id="325:659" name="Show more" x="0" y="120" width="76" height="17" />
+      </frame>
+    </frame>
+  </frame>
+  <frame id="325:212" name="Footer" x="0" y="2521.47900390625" width="1440" height="996">
+    <frame id="325:213" name="Inspiration for future getaways" x="80" y="48" width="1280" height="277">
+      <text id="325:214" name="Inspiration for future getaways" x="0" y="0" width="328" height="28" />
+      <frame id="325:215" name="Getaway categories" x="0" y="52" width="1280" height="33.000003814697266">
+        <instance id="325:216" name="Popular" x="0" y="0" width="52" height="33.000003814697266" />
+        <instance id="325:217" name="Coastal" x="84" y="0" width="52" height="17" />
+        <instance id="325:218" name="Historic" x="168" y="0" width="53" height="17" />
+        <instance id="325:219" name="Islands" x="253" y="0" width="49" height="17" />
+        <instance id="325:220" name="Lakes" x="334" y="0" width="40" height="17" />
+        <instance id="325:221" name="Things to do" x="406" y="0" width="85" height="17" />
+      </frame>
+      <frame id="325:222" name="Getaway destinations" x="0" y="109" width="1280" height="168">
+        <frame id="325:223" name="Destination row 1" x="0" y="0" width="1280" height="40">
+          <frame id="325:224" name="Valencia" x="0" y="0" width="193.3333282470703" height="40">
+            <instance id="325:225" name="Valencia" x="0" y="0" width="58" height="20" />
+            <text id="325:226" name="Flat rentals" x="0" y="20" width="193.3333282470703" height="20" />
+          </frame>
+          <frame id="325:227" name="New York City" x="217.3333282470703" y="0" width="193.33334350585938" height="40">
+            <instance id="325:228" name="New York City" x="0" y="0" width="96" height="20" />
+            <text id="325:229" name="Flat rentals" x="0" y="20" width="193.33334350585938" height="20" />
+          </frame>
+          <frame id="325:230" name="Funchal" x="434.66668701171875" y="0" width="193.33334350585938" height="40">
+            <instance id="325:231" name="Funchal" x="0" y="0" width="54" height="20" />
+            <text id="325:232" name="Cottage rentals" x="0" y="20" width="193.33334350585938" height="20" />
+          </frame>
+          <frame id="325:233" name="London" x="652" y="0" width="193.3333282470703" height="40">
+            <instance id="325:234" name="London" x="0" y="0" width="51" height="20" />
+            <text id="325:235" name="Flat rentals" x="0" y="20" width="193.3333282470703" height="20" />
+          </frame>
+          <frame id="325:236" name="Barcelona" x="869.3333129882812" y="0" width="193.33334350585938" height="40">
+            <instance id="325:237" name="Barcelona" x="0" y="0" width="68" height="20" />
+            <text id="325:238" name="Holiday rentals" x="0" y="20" width="193.33334350585938" height="20" />
+          </frame>
+          <frame id="325:239" name="Playa Blanca" x="1086.6666259765625" y="0" width="193.33334350585938" height="40">
+            <instance id="325:240" name="Playa Blanca" x="0" y="0" width="86" height="20" />
+            <text id="325:241" name="Villa rentals" x="0" y="20" width="193.33334350585938" height="20" />
+          </frame>
+        </frame>
+        <frame id="325:242" name="Destination row 2" x="0" y="64" width="1280" height="40">
+          <frame id="325:243" name="Marbella" x="0" y="0" width="193.3333282470703" height="40">
+            <instance id="325:244" name="Marbella" x="0" y="0" width="59" height="20" />
+            <text id="325:245" name="Villa rentals" x="0" y="20" width="193.3333282470703" height="20" />
+          </frame>
+          <frame id="325:246" name="Tenby" x="217.3333282470703" y="0" width="193.33334350585938" height="40">
+            <instance id="325:247" name="Tenby" x="0" y="0" width="42" height="20" />
+            <text id="325:248" name="Holiday rentals" x="0" y="20" width="193.33334350585938" height="20" />
+          </frame>
+          <frame id="325:249" name="Tignes" x="434.66668701171875" y="0" width="193.33334350585938" height="40">
+            <instance id="325:250" name="Tignes" x="0" y="0" width="47" height="20" />
+            <text id="325:251" name="Serviced apartment rentals" x="0" y="20" width="193.33334350585938" height="20" />
+          </frame>
+          <frame id="325:252" name="Seville" x="652" y="0" width="193.3333282470703" height="40">
+            <instance id="325:253" name="Seville" x="0" y="0" width="45" height="20" />
+            <text id="325:254" name="Serviced apartment rentals" x="0" y="20" width="193.3333282470703" height="20" />
+          </frame>
+          <frame id="325:255" name="Bath" x="869.3333129882812" y="0" width="193.33334350585938" height="40">
+            <instance id="325:256" name="Bath" x="0" y="0" width="32" height="20" />
+            <text id="325:257" name="Flat rentals" x="0" y="20" width="193.33334350585938" height="20" />
+          </frame>
+          <frame id="325:258" name="Newcastle upon Tyne" x="1086.6666259765625" y="0" width="193.33334350585938" height="40">
+            <instance id="325:259" name="Newcastle upon Tyne" x="0" y="0" width="146" height="20" />
+            <text id="325:260" name="Cabin rentals" x="0" y="20" width="193.33334350585938" height="20" />
+          </frame>
+        </frame>
+        <frame id="325:261" name="Destination row 3" x="0" y="128" width="1280" height="40">
+          <frame id="325:262" name="St Ives" x="0" y="0" width="193.3333282470703" height="40">
+            <instance id="325:263" name="St Ives" x="0" y="0" width="46" height="20" />
+            <text id="325:264" name="Holiday rentals" x="0" y="20" width="193.3333282470703" height="20" />
+          </frame>
+          <frame id="325:265" name="Scarborough" x="217.3333282470703" y="0" width="193.33334350585938" height="40">
+            <instance id="325:266" name="Scarborough" x="0" y="0" width="88" height="20" />
+            <text id="325:267" name="Flat rentals" x="0" y="20" width="193.33334350585938" height="20" />
+          </frame>
+          <frame id="325:268" name="Costa del Sol" x="434.66668701171875" y="0" width="193.33334350585938" height="40">
+            <instance id="325:269" name="Costa del Sol" x="0" y="0" width="89" height="20" />
+            <text id="325:270" name="Flat rentals" x="0" y="20" width="193.33334350585938" height="20" />
+          </frame>
+          <frame id="325:271" name="Athens" x="652" y="0" width="193.3333282470703" height="40">
+            <instance id="325:272" name="Athens" x="0" y="0" width="49" height="20" />
+            <text id="325:273" name="Pet-friendly rentals" x="0" y="20" width="193.3333282470703" height="20" />
+          </frame>
+          <frame id="325:274" name="Glasgow" x="869.3333129882812" y="0" width="193.33334350585938" height="40">
+            <instance id="325:275" name="Glasgow" x="0" y="0" width="59" height="20" />
+            <text id="325:276" name="Villa rentals" x="0" y="20" width="193.33334350585938" height="20" />
+          </frame>
+          <frame id="325:277" name="More destinations" x="1086.6666259765625" y="0" width="193.33334350585938" height="17">
+            <instance id="325:278" name="Show more destinations" x="0" y="0" width="96" height="17" />
+          </frame>
+        </frame>
+      </frame>
+    </frame>
+    <frame id="325:279" name="Support, hosting and Airbnb" x="80" y="389" width="1280" height="424">
+      <frame id="325:280" name="Support" x="0" y="0" width="410.6666564941406" height="280">
+        <text id="325:281" name="Support" x="0" y="0" width="55" height="20" />
+        <frame id="325:282" name="Support links" x="0" y="44" width="410.6666564941406" height="236">
+          <instance id="325:283" name="Help Centre" x="0" y="0" width="80" height="20" />
+          <instance id="325:284" name="Get help with a safety issue" x="0" y="36" width="183" height="20" />
+          <instance id="325:285" name="AirCover" x="0" y="72" width="58" height="20" />
+          <instance id="325:286" name="Anti-discrimination" x="0" y="108" width="125" height="20" />
+          <instance id="325:287" name="Disability support" x="0" y="144" width="116" height="20" />
+          <instance id="325:288" name="Cancellation options" x="0" y="180" width="135" height="20" />
+          <instance id="325:289" name="Report neighbourhood concern" x="0" y="216" width="207" height="20" />
+        </frame>
+      </frame>
+      <frame id="325:290" name="Hosting" x="434.6666564941406" y="0" width="410.66668701171875" height="424">
+        <text id="325:291" name="Hosting" x="0" y="0" width="53" height="20" />
+        <frame id="325:292" name="Hosting links" x="0" y="44" width="410.66668701171875" height="380">
+          <instance id="325:293" name="Airbnb your home" x="0" y="0" width="118" height="20" />
+          <instance id="325:294" name="Airbnb your hotel" x="0" y="36" width="114" height="20" />
+          <instance id="325:295" name="Airbnb your experience" x="0" y="72" width="154" height="20" />
+          <instance id="325:296" name="Airbnb your service" x="0" y="108" width="129" height="20" />
+          <instance id="325:297" name="AirCover for Hosts" x="0" y="144" width="122" height="20" />
+          <instance id="325:298" name="Hosting resources" x="0" y="180" width="121" height="20" />
+          <instance id="325:299" name="Community Centre" x="0" y="216" width="125" height="20" />
+          <instance id="325:300" name="Hosting responsibly" x="0" y="252" width="132" height="20" />
+          <instance id="325:301" name="Join a free hosting class" x="0" y="288" width="161" height="20" />
+          <instance id="325:302" name="Find a co-host" x="0" y="324" width="96" height="20" />
+          <instance id="325:303" name="Refer a host" x="0" y="360" width="80" height="20" />
+        </frame>
+      </frame>
+      <frame id="325:304" name="Airbnb" x="869.3333740234375" y="0" width="410.66668701171875" height="316">
+        <text id="325:305" name="Airbnb" x="0" y="0" width="46" height="20" />
+        <frame id="325:306" name="Airbnb links" x="0" y="44" width="410.66668701171875" height="272">
+          <instance id="325:307" name="2026 Summer Release" x="0" y="0" width="149" height="20" />
+          <instance id="325:308" name="Newsroom" x="0" y="36" width="72" height="20" />
+          <instance id="325:309" name="Careers" x="0" y="72" width="52" height="20" />
+          <instance id="325:310" name="Investors" x="0" y="108" width="61" height="20" />
+          <instance id="325:311" name="Gift cards" x="0" y="144" width="65" height="20" />
+          <instance id="325:312" name="Refer a friend to try experiences" x="0" y="180" width="214" height="20" />
+          <instance id="325:313" name="Refer a friend to try services" x="0" y="216" width="189" height="20" />
+          <instance id="325:314" name="Airbnb.org emergency stays" x="0" y="252" width="187" height="20" />
+        </frame>
+      </frame>
+    </frame>
+    <frame id="325:315" name="Legal and preferences" x="80" y="877" width="1280" height="87">
+      <frame id="325:316" name="Copyright and locale" x="0" y="25" width="1280" height="20">
+        <text id="325:317" name="© 2026 Airbnb, Inc." x="0" y="0" width="131" height="20" />
+        <frame id="325:318" name="Language, currency and social" x="877" y="0" width="403" height="20">
+          <frame id="325:319" name="Language" x="0" y="2" width="16" height="16" />
+          <instance id="325:323" name="English (GB)" x="40" y="0" width="84" height="20" />
+          <instance id="325:324" name="£ GBP" x="148" y="0" width="42" height="20" />
+          <instance id="325:325" name="Facebook" x="214" y="0" width="66" height="20" />
+          <instance id="325:326" name="X" x="304" y="0" width="9" height="20" />
+          <instance id="325:327" name="Instagram" x="337" y="0" width="66" height="20" />
+        </frame>
+      </frame>
+      <frame id="325:328" name="UK legal links" x="0" y="69" width="1280" height="18">
+        <instance id="325:329" name="Privacy" x="0" y="0" width="42" height="18" />
+        <instance id="325:330" name="Terms" x="58" y="0" width="36" height="18" />
+        <instance id="325:331" name="UK Modern Slavery Act" x="110" y="0" width="132" height="18" />
+        <instance id="325:332" name="Company details" x="258" y="0" width="95" height="18" />
+        <instance id="325:333" name="Airbnb UK Limited S.172 Statement" x="369" y="0" width="199" height="18" />
+        <instance id="325:334" name="Airbnb Payments UK Limited S.172 Statement" x="584" y="0" width="259" height="18" />
+        <instance id="325:335" name="Airbnb Payments UK Limited Corporate Governance Statement" x="859" y="0" width="358" height="18" />
+      </frame>
+    </frame>
+  </frame>
+</frame>
+IMPORTANT: After you call this tool, you MUST call get_design_context if trying to implement the design, since this tool only returns metadata. If you do not call get_design_context, the agent will not be able to implement the design.
+IMPORTANT: Inform the user that

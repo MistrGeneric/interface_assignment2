@@ -1,0 +1,15 @@
+<svg width="82" height="39" viewBox="0 0 82 39" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="0.5" y="0.5" width="81" height="38" rx="19" fill="white" stroke="#EBEBEB"/>
+<line x1="12.5" y1="14.75" x2="26.5" y2="14.75" stroke-width="1.5" stroke="#222222"/>
+<line x1="12.5" y1="18.75" x2="26.5" y2="18.75" stroke-width="1.5" stroke="#222222"/>
+<line x1="12.5" y1="22.75" x2="26.5" y2="22.75" stroke-width="1.5" stroke="#222222"/>
+<circle cx="59.5" cy="19.5" r="15" fill="#717171"/>
+<circle cx="70.5" cy="6.5" r="5.5" fill="#FF385C" stroke="white"/>
+<mask id="mask0_330_1115" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="47" y="7" width="25" height="25">
+<circle cx="59.5" cy="19.5" r="12.1875" fill="#737373"/>
+</mask>
+<g mask="url(#mask0_330_1115)">
+<circle cx="59.5" cy="17.625" r="6.5625" fill="white"/>
+<circle cx="59.5" cy="33.5625" r="11.25" fill="white"/>
+</g>
+</svg>

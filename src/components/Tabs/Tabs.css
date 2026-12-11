@@ -1,0 +1,177 @@
+/* Tabs — semantic/layout 토큰만 참조한다. primitive 직접 참조 금지(G1). */
+/* Updated to match Figma: Underline Tabs and Pill Tabs variants */
+.ds-tabs {
+  display: flex;
+  flex-direction: column;
+  font-family: var(--font-sans);
+  color: var(--color-text);
+}
+
+.ds-tabs--vertical { flex-direction: row; gap: calc(var(--spacing) * 4); }
+
+.ds-tabs__list {
+  display: flex;
+  gap: calc(var(--spacing) * 1);
+  max-width: fit-content;
+}
+
+/* ── Underline variant ── */
+.ds-tabs--underline .ds-tabs__list {
+  border-bottom: var(--border-width-thin) solid var(--color-border);
+}
+
+.ds-tabs--vertical.ds-tabs--underline .ds-tabs__list {
+  flex-direction: column;
+  border-bottom: 0;
+  border-right: var(--border-width-thin) solid var(--color-border);
+  flex: 0 0 auto;
+}
+
+/* ── Pill variant ── */
+.ds-tabs--pill .ds-tabs__list {
+  gap: calc(var(--spacing) * 2);
+  padding: calc(var(--spacing) * 1);
+  background: var(--color-surface);
+  border-radius: var(--radius-full);
+}
+
+/* Pill tabs: individual tabs are pill-shaped with circular edges */
+.ds-tabs--pill .ds-tabs__tab {
+  border-radius: var(--radius-full);
+}
+
+.ds-tabs__tab {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  min-width: calc(var(--spacing) * 10);
+  padding: calc(var(--spacing) * 2.5) calc(var(--spacing) * 4);
+  border: 0;
+  background: transparent;
+  color: var(--color-text-secondary);
+  font: inherit;
+  font-size: var(--text-body-2);
+  font-weight: var(--font-weight-regular);
+  line-height: 1;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: color var(--duration-fast) var(--ease-standard),
+              background var(--duration-fast) var(--ease-standard);
+}
+
+.ds-tabs--full-width {
+  width: 100%;
+}
+
+.ds-tabs--full-width .ds-tabs__list {
+  width: 100%;
+  max-width: 100%;
+  justify-content: space-between;
+}
+
+.ds-tabs--full-width .ds-tabs__tab {
+  flex: 0 0 auto;
+  padding: calc(var(--spacing) * 3) calc(var(--spacing) * 2);
+}
+
+/* ── Icon layout ── */
+.ds-tabs__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.ds-tabs__icon-img {
+  width: calc(var(--spacing) * 6);
+  height: calc(var(--spacing) * 6);
+  display: block;
+  object-fit: contain;
+}
+
+.ds-tabs--icon-top .ds-tabs__tab {
+  flex-direction: column;
+  gap: calc(var(--spacing) * 1);
+}
+
+.ds-tabs--icon-start .ds-tabs__tab {
+  flex-direction: row;
+  gap: calc(var(--spacing) * 2);
+}
+
+.ds-tabs--icon-end .ds-tabs__tab {
+  flex-direction: row-reverse;
+  gap: calc(var(--spacing) * 2);
+}
+
+/* ── Hover state ── */
+.ds-tabs__tab:hover:not(:disabled) {
+  color: var(--color-text);
+}
+
+.ds-tabs--pill .ds-tabs__tab:hover:not(:disabled):not([aria-selected="true"]) {
+  background: var(--color-neutral-02);
+}
+
+/* ── Focus ring ── */
+.ds-tabs__tab:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: -2px;
+}
+
+/* ── Disabled state ── */
+.ds-tabs__tab:disabled {
+  color: var(--color-text-disabled);
+  cursor: not-allowed;
+}
+
+/* ── Active/Selected state ── */
+/* Figma: Active tab uses Shade 02 (#222222) text with Semibold weight */
+.ds-tabs__tab[aria-selected="true"] {
+  color: var(--color-text);
+  font-weight: var(--font-weight-type-body-copy-18pt-semibold);
+}
+
+/* Underline indicator */
+.ds-tabs--underline .ds-tabs__tab[aria-selected="true"]::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: calc(var(--border-width-thin) * -1);
+  height: calc(var(--spacing) * 0.5);
+  background: var(--color-text);
+}
+
+.ds-tabs--vertical.ds-tabs--underline .ds-tabs__tab[aria-selected="true"]::after {
+  left: auto;
+  top: 0;
+  bottom: 0;
+  right: calc(var(--border-width-thin) * -1);
+  width: calc(var(--spacing) * 0.5);
+  height: auto;
+}
+
+/* Pill active state */
+.ds-tabs--pill .ds-tabs__tab[aria-selected="true"] {
+  background: var(--color-bg);
+  box-shadow: var(--shadow-sm);
+}
+
+.ds-tabs__panel {
+  padding: calc(var(--spacing) * 4) 0;
+  font-size: var(--text-body-2);
+  line-height: var(--leading-normal);
+  color: var(--color-text-secondary);
+}
+
+.ds-tabs__panel:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+.ds-tabs--sm .ds-tabs__tab {
+  padding: calc(var(--spacing) * 2) calc(var(--spacing) * 3);
+}

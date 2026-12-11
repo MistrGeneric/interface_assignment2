@@ -1,0 +1,46 @@
+.ds-property-type-tile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: calc(var(--spacing) * 3);
+  padding: calc(var(--spacing) * 6) calc(var(--spacing) * 4);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface-raised);
+  border: var(--border-width-thin) solid var(--color-border);
+  font-family: var(--font-sans);
+}
+
+.ds-property-type-tile--compact {
+  gap: calc(var(--spacing) * 2);
+}
+
+.ds-property-type-tile__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-text);
+}
+
+.ds-property-type-tile__label {
+  font-size: var(--text-body-2);
+  font-weight: var(--font-weight-regular);
+  line-height: 1;
+  letter-spacing: 0;
+  color: var(--color-text-secondary);
+  text-align: center;
+}
+
+.ds-property-type-tile--has-description .ds-property-type-tile__label {
+  font-size: var(--text-body-1);
+  font-weight: 590;
+  color: var(--color-text);
+}
+
+.ds-property-type-tile__description {
+  font-size: var(--text-body-2);
+  font-weight: var(--font-weight-regular);
+  line-height: 1.25;
+  color: var(--color-text-secondary);
+  text-align: center;
+}
